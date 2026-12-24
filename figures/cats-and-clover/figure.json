@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "cats-and-clover",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/244",
+  "minHeightPx": 496,
+  "maxPayloadKb": 96,
+  "parameters": {
+    "cats": {
+      "type": "number",
+      "min": 0,
+      "max": 8,
+      "default": 4,
+      "step": 1
+    },
+    "birds": {
+      "type": "number",
+      "min": 0,
+      "max": 8,
+      "default": 1,
+      "step": 1
+    },
+    "where": {
+      "type": "enum",
+      "values": [
+        "england",
+        "paraguay"
+      ],
+      "default": "england"
+    }
+  },
+  "plates": [
+    {
+      "id": "four-cats",
+      "label": {
+        "en": "Cats, mice, humble-bees and red clover.",
+        "es-MX": "Gatos, ratones, abejorros y trébol rojo."
+      },
+      "params": {},
+      "file": "plates/four-cats.svg",
+      "format": "svg"
+    },
+    {
+      "id": "fewer-cats",
+      "label": {
+        "en": "With two cats: many mice, few nests, little clover.",
+        "es-MX": "Con dos gatos: muchos ratones, pocos nidos, poco trébol."
+      },
+      "params": {
+        "cats": 2
+      },
+      "file": "plates/fewer-cats.svg",
+      "format": "svg"
+    },
+    {
+      "id": "more-cats",
+      "label": {
+        "en": "With eight cats the nests are safe and the clover spreads.",
+        "es-MX": "Con ocho gatos los nidos están a salvo y el trébol se extiende."
+      },
+      "params": {
+        "cats": 8
+      },
+      "file": "plates/more-cats.svg",
+      "format": "svg"
+    },
+    {
+      "id": "paraguay",
+      "label": {
+        "en": "Paraguay, if there were more birds that eat insects.",
+        "es-MX": "Paraguay, si hubiera más aves que comen insectos."
+      },
+      "params": {
+        "where": "paraguay",
+        "birds": 6
+      },
+      "file": "plates/paraguay.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Four rows, each acting on the row under it. In England cats eat mice, mice destroy the nests of humble-bees, and only humble-bees reach the honey of red clover: with more cats there is more clover. In Paraguay birds eat a fly that kills newborn calves and foals: with more birds cattle would run wild and the grass would change. The directions are Darwin’s; the numbers only show more and less, except that at four cats more than two thirds of the nests are lost, as Mr. Newman believed.",
+      "es-MX": "Cuatro filas; cada una actúa sobre la que tiene debajo. En Inglaterra los gatos comen ratones, los ratones destruyen los nidos de los abejorros y sólo los abejorros alcanzan la miel del trébol rojo: con más gatos hay más trébol. En Paraguay las aves comen una mosca que mata a los becerros y potros recién nacidos: con más aves el ganado se haría cimarrón y el pasto cambiaría. Las direcciones son de Darwin; los números sólo muestran más y menos, salvo que con cuatro gatos se pierden más de dos tercios de los nidos, como creía el señor Newman."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

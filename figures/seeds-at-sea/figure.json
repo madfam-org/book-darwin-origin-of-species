@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "seeds-at-sea",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/252",
+  "minHeightPx": 460,
+  "maxPayloadKb": 96,
+  "parameters": {
+    "days": {
+      "type": "number",
+      "min": 0,
+      "max": 28,
+      "default": 28,
+      "step": 1
+    },
+    "speed": {
+      "type": "number",
+      "min": 20,
+      "max": 60,
+      "default": 33,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "twenty-eight-days",
+      "label": {
+        "en": "Fourteen kinds in a hundred, and 924 miles in 28 days.",
+        "es-MX": "Catorce especies de cada cien, y 924 millas en 28 días."
+      },
+      "params": {},
+      "file": "plates/twenty-eight-days.svg",
+      "format": "svg"
+    },
+    {
+      "id": "ten-days",
+      "label": {
+        "en": "After ten days, 330 miles.",
+        "es-MX": "A los diez días, 330 millas."
+      },
+      "params": {
+        "days": 10
+      },
+      "file": "plates/ten-days.svg",
+      "format": "svg"
+    },
+    {
+      "id": "fast-current",
+      "label": {
+        "en": "The fastest current he names, 60 miles a day.",
+        "es-MX": "La corriente más rápida que nombra, 60 millas por día."
+      },
+      "params": {
+        "speed": 60
+      },
+      "file": "plates/fast-current.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A hundred seeds stand for a hundred kinds of plant. From Darwin’s own trials with jars of salt water, 64 kinds of 87 were alive after 28 days, and 18 kinds of 94, dried beforehand, still floated: together about 14 in a hundred. Below, a current carries such seeds from a coast. At the average of 33 miles a day they go 924 miles in 28 days. Three islands are marked at their rough distance from the nearest continent, to give a measure; the distances are of this edition.",
+      "es-MX": "Cien semillas valen por cien especies de plantas. De los ensayos de Darwin con frascos de agua salada, 64 especies de 87 vivían a los 28 días, y 18 de 94, secadas antes, seguían a flote: juntas, unas 14 de cada cien. Abajo una corriente lleva esas semillas desde una costa. Al promedio de 33 millas por día recorren 924 en 28 días. Tres islas se marcan a su distancia aproximada del continente más cercano, para dar una medida; las distancias son de esta edición."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

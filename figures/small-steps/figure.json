@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "small-steps",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/262",
+  "minHeightPx": 472,
+  "maxPayloadKb": 80,
+  "parameters": {
+    "generations": {
+      "type": "number",
+      "min": 1,
+      "max": 60,
+      "default": 40,
+      "step": 1
+    },
+    "keep": {
+      "type": "enum",
+      "values": [
+        "largest",
+        "smallest",
+        "middle",
+        "chance"
+      ],
+      "default": "largest"
+    }
+  },
+  "plates": [
+    {
+      "id": "forty-generations",
+      "label": {
+        "en": "Always keep the largest of eight: forty generations.",
+        "es-MX": "Conservar siempre la mayor de ocho: cuarenta generaciones."
+      },
+      "params": {},
+      "file": "plates/forty-generations.svg",
+      "format": "svg"
+    },
+    {
+      "id": "any-one",
+      "label": {
+        "en": "Keep any one of the eight: the size wanders.",
+        "es-MX": "Conservar una cualquiera de las ocho: el tamaño vaga."
+      },
+      "params": {
+        "keep": "chance",
+        "generations": 60
+      },
+      "file": "plates/any-one.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-smallest",
+      "label": {
+        "en": "Always keep the smallest.",
+        "es-MX": "Conservar siempre la menor."
+      },
+      "params": {
+        "keep": "smallest"
+      },
+      "file": "plates/the-smallest.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A model made for this edition, not an experiment of Darwin’s. Each parent has eight young that differ from it by a few parts in a hundred, up and down alike. One is kept as the parent of the next eight. If it is always the largest, the berry is about three times as broad after forty generations; if always the smallest, about a third; if any one, it wanders and gets nowhere in particular. The scale of sizes doubles at each line.",
+      "es-MX": "Un modelo hecho para esta edición, no un experimento de Darwin. Cada planta madre tiene ocho crías que difieren de ella en unas partes por ciento, hacia arriba y hacia abajo por igual. Se conserva una como madre de las ocho siguientes. Si es siempre la mayor, el fruto es unas tres veces más ancho a las cuarenta generaciones; si es siempre la menor, cerca de un tercio; si es una cualquiera, vaga sin llegar a ninguna parte. La escala de tamaños se duplica en cada línea."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

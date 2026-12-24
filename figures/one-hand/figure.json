@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "one-hand",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/336",
+  "minHeightPx": 561,
+  "maxPayloadKb": 128,
+  "parameters": {
+    "change": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 100,
+      "step": 1
+    },
+    "animal": {
+      "type": "enum",
+      "values": [
+        "mole",
+        "horse",
+        "porpoise",
+        "bat"
+      ],
+      "default": "mole"
+    }
+  },
+  "plates": [
+    {
+      "id": "man-and-mole",
+      "label": {
+        "en": "The arm of a man and the fore limb of a mole.",
+        "es-MX": "El brazo de un hombre y la pata delantera de un topo."
+      },
+      "params": {},
+      "file": "plates/man-and-mole.svg",
+      "format": "svg"
+    },
+    {
+      "id": "man-and-horse",
+      "label": {
+        "en": "The arm of a man and the fore leg of a horse.",
+        "es-MX": "El brazo de un hombre y la pata delantera de un caballo."
+      },
+      "params": {
+        "animal": "horse"
+      },
+      "file": "plates/man-and-horse.svg",
+      "format": "svg"
+    },
+    {
+      "id": "man-and-porpoise",
+      "label": {
+        "en": "The arm of a man and the paddle of a porpoise.",
+        "es-MX": "El brazo de un hombre y la aleta de una marsopa."
+      },
+      "params": {
+        "animal": "porpoise"
+      },
+      "file": "plates/man-and-porpoise.svg",
+      "format": "svg"
+    },
+    {
+      "id": "man-and-bat",
+      "label": {
+        "en": "The arm of a man and the wing of a bat.",
+        "es-MX": "El brazo de un hombre y el ala de un murciélago."
+      },
+      "params": {
+        "animal": "bat"
+      },
+      "file": "plates/man-and-bat.svg",
+      "format": "svg"
+    },
+    {
+      "id": "half-way",
+      "label": {
+        "en": "Half-way from the arm to the wing.",
+        "es-MX": "A medio camino del brazo al ala."
+      },
+      "params": {
+        "animal": "bat",
+        "change": 50
+      },
+      "file": "plates/half-way.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "At the left is the arm of a man from the shoulder to the finger tips; at the right that of a mole, a horse, a porpoise or a bat, drawn to the same height. Each kind of bone has its colour: one bone in the upper arm, two in the forearm, the small ones of the wrist, and the fingers. The slider changes the one into the other: lengths and breadths change, and the order never does. The drawings are simplified; the wrist is shown with eight bones in all, and of the many joints of the porpoise only some are drawn.",
+      "es-MX": "A la izquierda está el brazo de un hombre desde el hombro hasta la punta de los dedos; a la derecha el de un topo, un caballo, una marsopa o un murciélago, dibujado a la misma altura. Cada clase de hueso tiene su color: uno en el brazo, dos en el antebrazo, los pequeños de la muñeca y los dedos. El control cambia el uno en el otro: cambian los largos y los anchos, y nunca el orden. Los dibujos están simplificados; la muñeca lleva ocho huesos en todos, y de las muchas articulaciones de la marsopa sólo se dibujan algunas."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

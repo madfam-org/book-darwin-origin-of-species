@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "the-diagram",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "420/452",
+  "minHeightPx": 639,
+  "maxPayloadKb": 448,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 14,
+      "default": 14,
+      "step": 1
+    },
+    "look": {
+      "type": "enum",
+      "values": [
+        "all",
+        "eight",
+        "rock",
+        "groups"
+      ],
+      "default": "all"
+    }
+  },
+  "plates": [
+    {
+      "id": "fourteen-thousand",
+      "label": {
+        "en": "Fourteen thousand generations: eight species from A, six from I, and F unchanged.",
+        "es-MX": "Catorce mil generaciones: ocho especies de A, seis de I, y F sin cambio."
+      },
+      "params": {},
+      "file": "plates/fourteen-thousand.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-start",
+      "label": {
+        "en": "Eleven species of one genus, A to L.",
+        "es-MX": "Once especies de un género, de la A a la L."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/the-start.svg",
+      "format": "svg"
+    },
+    {
+      "id": "a-thousand",
+      "label": {
+        "en": "After a thousand generations: a¹ and m¹ from A, z¹ from I.",
+        "es-MX": "Tras mil generaciones: a¹ y m¹ de A, z¹ de I."
+      },
+      "params": {
+        "step": 1
+      },
+      "file": "plates/a-thousand.svg",
+      "format": "svg"
+    },
+    {
+      "id": "five-thousand",
+      "label": {
+        "en": "After five thousand generations.",
+        "es-MX": "Tras cinco mil generaciones."
+      },
+      "params": {
+        "step": 5
+      },
+      "file": "plates/five-thousand.svg",
+      "format": "svg"
+    },
+    {
+      "id": "ten-thousand",
+      "label": {
+        "en": "After ten thousand generations: three forms from A, two from I.",
+        "es-MX": "Tras diez mil generaciones: tres formas de A y dos de I."
+      },
+      "params": {
+        "step": 10
+      },
+      "file": "plates/ten-thousand.svg",
+      "format": "svg"
+    },
+    {
+      "id": "eight-from-a",
+      "label": {
+        "en": "The eight species that come from A, and how long ago each group parted.",
+        "es-MX": "Las ocho especies que vienen de A, y desde cuándo se separó cada grupo."
+      },
+      "params": {
+        "look": "eight"
+      },
+      "file": "plates/eight-from-a.svg",
+      "format": "svg"
+    },
+    {
+      "id": "as-strata",
+      "label": {
+        "en": "The same diagram read as layers of rock. The ringed finds link the three families of A.",
+        "es-MX": "El mismo diagrama leído como capas de roca. Los hallazgos marcados unen las tres familias de A."
+      },
+      "params": {
+        "look": "rock"
+      },
+      "file": "plates/as-strata.svg",
+      "format": "svg"
+    },
+    {
+      "id": "as-families",
+      "label": {
+        "en": "The same diagram read as groups inside groups.",
+        "es-MX": "El mismo diagrama leído como grupos dentro de grupos."
+      },
+      "params": {
+        "look": "groups"
+      },
+      "file": "plates/as-families.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Eleven species, A to L, stand along the lowest line at unequal distances. From A and from I dotted lines rise and branch, line by line, each line standing for a thousand generations; most of the young of each fan come to nothing. The other nine rise straight and most of them stop. At the tenth line three forms descend from A and two from I; at the fourteenth there are eight and six, and F has not changed. The same drawing can be read as layers of rock, with the living on the top line only, or as groups inside groups.",
+      "es-MX": "Once especies, de la A a la L, están sobre la línea más baja a distancias desiguales. De la A y de la I suben líneas de puntos que se ramifican, línea por línea; cada línea vale mil generaciones y casi todas las crías de cada abanico se pierden. Las otras nueve suben derechas y casi todas se detienen. En la décima línea hay tres formas que vienen de A y dos que vienen de I; en la decimocuarta son ocho y seis, y F no ha cambiado. El mismo dibujo puede leerse como capas de roca, con los vivos sólo en la línea de arriba, o como grupos dentro de grupos."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

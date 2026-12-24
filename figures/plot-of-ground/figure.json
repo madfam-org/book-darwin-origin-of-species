@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "plot-of-ground",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/246",
+  "minHeightPx": 499,
+  "maxPayloadKb": 96,
+  "parameters": {
+    "gone": {
+      "type": "number",
+      "min": 0,
+      "max": 295,
+      "default": 295,
+      "step": 1
+    },
+    "growth": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 100,
+      "step": 1
+    },
+    "plot": {
+      "type": "enum",
+      "values": [
+        "seedlings",
+        "turf"
+      ],
+      "default": "seedlings"
+    }
+  },
+  "plates": [
+    {
+      "id": "weeds",
+      "label": {
+        "en": "Of 357 seedlings, 62 are left.",
+        "es-MX": "De 357 plántulas quedan 62."
+      },
+      "params": {},
+      "file": "plates/weeds.svg",
+      "format": "svg"
+    },
+    {
+      "id": "turf",
+      "label": {
+        "en": "Turf left to grow: nine kinds of twenty have perished.",
+        "es-MX": "Césped que se dejó crecer: nueve especies de veinte han muerto."
+      },
+      "params": {
+        "plot": "turf"
+      },
+      "file": "plates/turf.svg",
+      "format": "svg"
+    },
+    {
+      "id": "turf-mown",
+      "label": {
+        "en": "The same turf kept short: all twenty kinds live.",
+        "es-MX": "El mismo césped segado: viven las veinte especies."
+      },
+      "params": {
+        "plot": "turf",
+        "growth": 0
+      },
+      "file": "plates/turf-mown.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The first plot is three feet by two, dug and cleared. All its 357 seedlings are drawn, and those that slugs and insects destroy turn into crosses: 295 of them. The second is turf of twenty kinds of plant. While it is mown all live; when it is left to grow the tall kinds shade the low ones, and nine perish. The places of the seedlings and the forms of the twenty kinds are of this edition; the numbers are Darwin’s.",
+      "es-MX": "El primer terreno mide tres pies por dos y está labrado y limpio. Se dibujan sus 357 plántulas, y las que destruyen las babosas y los insectos se vuelven cruces: son 295. El segundo es césped de veinte especies. Mientras se siega viven todas; cuando se le deja crecer, las altas dan sombra a las bajas y mueren nueve. Los lugares de las plántulas y las formas de las veinte especies son de esta edición; los números son de Darwin."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "dome-of-the-weald",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/280",
+  "minHeightPx": 540,
+  "maxPayloadKb": 80,
+  "parameters": {
+    "inches": {
+      "type": "number",
+      "min": 0.5,
+      "max": 12,
+      "default": 1,
+      "step": 0.5
+    },
+    "cliff": {
+      "type": "number",
+      "min": 100,
+      "max": 1100,
+      "default": 500,
+      "step": 50
+    },
+    "done": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 60,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "his-sum",
+      "label": {
+        "en": "The dome of the Weald, part eaten away; the dotted line is what is gone.",
+        "es-MX": "El domo del Weald, comido en parte; la línea de puntos es lo que falta."
+      },
+      "params": {},
+      "file": "plates/his-sum.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-dome",
+      "label": {
+        "en": "The dome before the sea began.",
+        "es-MX": "El domo antes de que empezara el mar."
+      },
+      "params": {
+        "done": 0
+      },
+      "file": "plates/the-dome.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-weald",
+      "label": {
+        "en": "The Weald: only the two edges of the dome are left.",
+        "es-MX": "El Weald: sólo quedan los dos bordes del domo."
+      },
+      "params": {
+        "done": 100
+      },
+      "file": "plates/the-weald.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A section from the North Downs to the South Downs, with the heights drawn far too large. The layers rise on both sides towards an arch that is no longer there; a dotted line shows where its top must have been. The sea eats a cliff back from the south; a bar below counts the years for the whole, each mark ten times the last. With a cliff of 500 feet, an inch in a century, 22 miles and 1,100 feet of rock, the sum is Darwin’s: 306,662,400 years. He took it out of the third edition: his critics had shown that the rate was far too slow.",
+      "es-MX": "Un corte de los North Downs a los South Downs, con las alturas muy exageradas. Las capas suben por ambos lados hacia un arco que ya no existe; una línea de puntos muestra dónde debió estar su cima. El mar va comiendo un acantilado desde el sur; una barra abajo cuenta los años del total, cada marca diez veces la anterior. Con un acantilado de 500 pies, una pulgada por siglo, 22 millas y 1,100 pies de roca, la cuenta es la de Darwin: 306,662,400 años. La quitó de la tercera edición: sus críticos habían mostrado que el ritmo era demasiado lento."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

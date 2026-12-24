@@ -1,0 +1,29 @@
+[
+  {
+    "id": "darwin-1859",
+    "type": "book",
+    "title": "On the Origin of Species by Means of Natural Selection, or the Preservation of Favoured Races in the Struggle for Life",
+    "author": [
+      {
+        "family": "Darwin",
+        "given": "Charles"
+      }
+    ],
+    "publisher": "John Murray",
+    "publisher-place": "London",
+    "issued": {
+      "date-parts": [
+        [
+          1859
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gutenberg-1228",
+    "type": "webpage",
+    "title": "On the Origin of Species (transcription no. 1228)",
+    "publisher": "Project Gutenberg",
+    "URL": "https://www.gutenberg.org/ebooks/1228"
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "broken-record",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/304",
+  "minHeightPx": 477,
+  "maxPayloadKb": 128,
+  "parameters": {
+    "time": {
+      "type": "number",
+      "min": 2,
+      "max": 100,
+      "default": 100,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "half-the-time",
+      "label": {
+        "en": "A shell that changes evenly, and what the rocks keep of it.",
+        "es-MX": "Una concha que cambia por igual, y lo que las rocas guardan de ella."
+      },
+      "params": {},
+      "file": "plates/half-the-time.svg",
+      "format": "svg"
+    },
+    {
+      "id": "one-bed",
+      "label": {
+        "en": "The first formation.",
+        "es-MX": "La primera formación."
+      },
+      "params": {
+        "time": 28
+      },
+      "file": "plates/one-bed.svg",
+      "format": "svg"
+    },
+    {
+      "id": "worn-away",
+      "label": {
+        "en": "Beds are worn away again while the ground rises.",
+        "es-MX": "Las capas se gastan otra vez mientras el suelo sube."
+      },
+      "params": {
+        "time": 52
+      },
+      "file": "plates/worn-away.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Above, twelve shells in the order of time: each a little taller and with more ribs than the last. Blue bands mark the ages in which the ground sinks. Only then is mud laid down thick enough to last; when the ground rises the sea wears the upper beds away again. Below stands the heap that is left, with its shells in it. Red wavy lines are ages of which nothing is kept, and across each of them the shell seems to leap. The rise and fall of the ground is invented for this edition.",
+      "es-MX": "Arriba, doce conchas en el orden del tiempo: cada una un poco más alta y con más costillas que la anterior. Las franjas azules son las épocas en que el suelo se hunde. Sólo entonces se deposita lodo bastante grueso para durar; cuando el suelo sube, el mar vuelve a gastar las capas de arriba. Abajo está el montón que queda, con sus conchas. Las líneas rojas onduladas son épocas de las que nada se conserva, y al cruzarlas la concha parece dar un salto. Las subidas y bajadas del suelo son invención de esta edición."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

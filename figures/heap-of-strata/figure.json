@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "heap-of-strata",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/300",
+  "minHeightPx": 472,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "rate": {
+      "type": "number",
+      "min": 100,
+      "max": 2000,
+      "default": 600,
+      "step": 50
+    }
+  },
+  "plates": [
+    {
+      "id": "all-three",
+      "label": {
+        "en": "The three series of strata, 72,584 feet in all, beside Everest.",
+        "es-MX": "Las tres series de estratos, 72,584 pies en total, junto al Everest."
+      },
+      "params": {},
+      "file": "plates/all-three.svg",
+      "format": "svg"
+    },
+    {
+      "id": "faster",
+      "label": {
+        "en": "The same heap, laid down more than three times as fast.",
+        "es-MX": "El mismo montón, depositado más de tres veces más rápido."
+      },
+      "params": {
+        "rate": 2000
+      },
+      "file": "plates/faster.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The greatest thickness of each of the three great series of rocks in Britain, one upon another as Professor Ramsay gave them to Darwin: 57,154, 13,190 and 2,240 feet, together 72,584. Beside the heap stands Everest on the same scale, less than half as high. Red marks at the side count the years, one for each hundred thousand, if mud were laid down at the rate chosen; 600 feet is the estimate he quotes for the Mississippi.",
+      "es-MX": "El mayor espesor de cada una de las tres grandes series de rocas de Gran Bretaña, una sobre otra, como el profesor Ramsay se las dio a Darwin: 57,154, 13,190 y 2,240 pies, en total 72,584. Junto al montón está el Everest a la misma escala, menos de la mitad de alto. Unas marcas rojas cuentan los años, una por cada cien mil, si el lodo se depositara al ritmo elegido; 600 pies es el cálculo que cita para el Misisipi."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

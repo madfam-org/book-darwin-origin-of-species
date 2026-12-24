@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "from-nerve-to-eye",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/240",
+  "minHeightPx": 400,
+  "maxPayloadKb": 80,
+  "parameters": {
+    "grade": {
+      "type": "number",
+      "min": 0,
+      "max": 3,
+      "default": 1,
+      "step": 0.05
+    }
+  },
+  "plates": [
+    {
+      "id": "cup",
+      "label": {
+        "en": "A cup: each lamp lights more of one side.",
+        "es-MX": "Una copa: cada lámpara alumbra más un lado."
+      },
+      "params": {},
+      "file": "plates/cup.svg",
+      "format": "svg"
+    },
+    {
+      "id": "patch",
+      "label": {
+        "en": "A flat patch of nerve tells light from dark.",
+        "es-MX": "Una mancha plana de nervio distingue la luz de la sombra."
+      },
+      "params": {
+        "grade": 0
+      },
+      "file": "plates/patch.svg",
+      "format": "svg"
+    },
+    {
+      "id": "small-hole",
+      "label": {
+        "en": "A small hole makes a dim picture.",
+        "es-MX": "Un orificio pequeño da una imagen tenue."
+      },
+      "params": {
+        "grade": 2
+      },
+      "file": "plates/small-hole.svg",
+      "format": "svg"
+    },
+    {
+      "id": "lens",
+      "label": {
+        "en": "A lens makes a sharp one.",
+        "es-MX": "Una lente da una imagen nítida."
+      },
+      "params": {
+        "grade": 3
+      },
+      "file": "plates/lens.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Two lamps, a red and a blue, stand at the left; at the right is a sheet of nerve with dark pigment behind it. As the grade rises the sheet bends into a hollow and a cup, the cup closes until only a small hole is left, and a clear drop in the hole becomes a lens. Coloured bands show what each lamp lights: at first the whole sheet, then two halves, then two patches, then two points. The steps are drawn for this edition: Darwin names the first and the last, and says that every step between them must have been of use.",
+      "es-MX": "Dos lámparas, una roja y una azul, están a la izquierda; a la derecha hay una lámina de nervio con pigmento oscuro detrás. Al subir el grado la lámina se dobla en hueco y en copa, la copa se cierra hasta dejar sólo un orificio y una gota clara en el orificio se vuelve lente. Unas bandas de color muestran lo que alumbra cada lámpara: primero toda la lámina, luego dos mitades, luego dos manchas y luego dos puntos. Los pasos se dibujaron para esta edición: Darwin nombra el primero y el último, y dice que cada paso intermedio debió ser útil."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

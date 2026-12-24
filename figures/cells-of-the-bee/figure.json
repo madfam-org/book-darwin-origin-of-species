@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "cells-of-the-bee",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/268",
+  "minHeightPx": 525,
+  "maxPayloadKb": 96,
+  "parameters": {
+    "apart": {
+      "type": "number",
+      "min": 1.41421,
+      "max": 2.6,
+      "default": 1.41421,
+      "step": 0.00001
+    },
+    "turn": {
+      "type": "number",
+      "min": 0,
+      "max": 360,
+      "default": 20,
+      "step": 1
+    },
+    "view": {
+      "type": "enum",
+      "values": [
+        "comb",
+        "cell"
+      ],
+      "default": "comb"
+    }
+  },
+  "plates": [
+    {
+      "id": "as-near-as-he-says",
+      "label": {
+        "en": "At the radius times √2 the round cells have become hexagons.",
+        "es-MX": "A una distancia de √2 veces el radio las celdas redondas se han vuelto hexágonos."
+      },
+      "params": {},
+      "file": "plates/as-near-as-he-says.svg",
+      "format": "svg"
+    },
+    {
+      "id": "apart",
+      "label": {
+        "en": "Round cells, each alone.",
+        "es-MX": "Celdas redondas, cada una sola."
+      },
+      "params": {
+        "apart": 2.5
+      },
+      "file": "plates/apart.svg",
+      "format": "svg"
+    },
+    {
+      "id": "touching",
+      "label": {
+        "en": "Round cells that touch.",
+        "es-MX": "Celdas redondas que se tocan."
+      },
+      "params": {
+        "apart": 2
+      },
+      "file": "plates/touching.svg",
+      "format": "svg"
+    },
+    {
+      "id": "melipona",
+      "label": {
+        "en": "Nearer: a flat wall where two would cross.",
+        "es-MX": "Más cerca: una pared plana donde dos se cruzarían."
+      },
+      "params": {
+        "apart": 1.85
+      },
+      "file": "plates/melipona.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-foot",
+      "label": {
+        "en": "One cell of the hive-bee, with the three rhombs of its foot.",
+        "es-MX": "Una celda de la abeja, con los tres rombos de su fondo."
+      },
+      "params": {
+        "view": "cell"
+      },
+      "file": "plates/the-foot.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Seen from above, equal round cells stand in rows at one distance from each other. As the distance grows smaller they touch, and then a flat wall takes the place of the parts that would cross. Below 1.73 times the radius each cell is a hexagon with no waste between. At 1.41421 times the radius, the distance that Professor Miller gave Darwin, no round part is left at the foot either. The second view is that cell: a hexagonal prism closed by three rhombs whose angles are 109° 28′ and 70° 32′.",
+      "es-MX": "Vistas desde arriba, unas celdas redondas iguales están en filas a la misma distancia unas de otras. Al reducirse la distancia se tocan, y después una pared plana ocupa el lugar de las partes que se cruzarían. Por debajo de 1.73 veces el radio cada celda es un hexágono sin desperdicio. A 1.41421 veces el radio, la distancia que el profesor Miller dio a Darwin, tampoco queda parte redonda en el fondo. La segunda vista es esa celda: un prisma hexagonal cerrado por tres rombos cuyos ángulos miden 109° 28′ y 70° 32′."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

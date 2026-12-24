@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "cold-and-back",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/236",
+  "minHeightPx": 395,
+  "maxPayloadKb": 128,
+  "parameters": {
+    "time": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 50,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "cold",
+      "label": {
+        "en": "The height of the cold: arctic plants cover the plain.",
+        "es-MX": "Lo más fuerte del frío: las plantas árticas cubren la llanura."
+      },
+      "params": {},
+      "file": "plates/cold.svg",
+      "format": "svg"
+    },
+    {
+      "id": "before",
+      "label": {
+        "en": "Before: arctic plants in the north only.",
+        "es-MX": "Antes: plantas árticas sólo en el norte."
+      },
+      "params": {
+        "time": 0
+      },
+      "file": "plates/before.svg",
+      "format": "svg"
+    },
+    {
+      "id": "cooling",
+      "label": {
+        "en": "It grows cold, and all the plants move south.",
+        "es-MX": "Se enfría, y todas las plantas van hacia el sur."
+      },
+      "params": {
+        "time": 28
+      },
+      "file": "plates/cooling.svg",
+      "format": "svg"
+    },
+    {
+      "id": "warming",
+      "label": {
+        "en": "It grows warm: they go north, and upwards.",
+        "es-MX": "Se calienta: van hacia el norte, y hacia arriba."
+      },
+      "params": {
+        "time": 74
+      },
+      "file": "plates/warming.svg",
+      "format": "svg"
+    },
+    {
+      "id": "after",
+      "label": {
+        "en": "After: the same plants in the north and on every high top.",
+        "es-MX": "Después: las mismas plantas en el norte y en cada cima alta."
+      },
+      "params": {
+        "time": 100
+      },
+      "file": "plates/after.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A section of a continent from the far north, at the left, to the south, with a wide plain and high mountains. Small blue plants are arctic, green ones temperate, and the last belong to warmer lands. As it grows cold all of them move south, until the arctic plants reach the feet of the mountains. As it grows warm they go back north, and also upwards. In the end the same plants live in the north and on each high top, with none between. The land and the degrees of cold are of this edition.",
+      "es-MX": "Un corte de un continente desde el extremo norte, a la izquierda, hacia el sur, con una llanura ancha y montañas altas. Las plantas azules son árticas, las verdes templadas y las últimas de tierras más cálidas. Al enfriarse, todas van hacia el sur, hasta que las árticas llegan al pie de las montañas. Al calentarse vuelven al norte y también suben. Al final las mismas plantas viven en el norte y en cada cima alta, y no hay ninguna entre ellas. El terreno y los grados de frío son de esta edición."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "how-they-multiply",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/240",
+  "minHeightPx": 538,
+  "maxPayloadKb": 128,
+  "parameters": {
+    "plantYears": {
+      "type": "number",
+      "min": 0,
+      "max": 20,
+      "default": 20,
+      "step": 1
+    },
+    "elephantYears": {
+      "type": "number",
+      "min": 0,
+      "max": 750,
+      "default": 750,
+      "step": 10
+    },
+    "peopleYears": {
+      "type": "number",
+      "min": 0,
+      "max": 1000,
+      "default": 1000,
+      "step": 25
+    },
+    "kind": {
+      "type": "enum",
+      "values": [
+        "plant",
+        "elephant",
+        "people"
+      ],
+      "default": "plant"
+    }
+  },
+  "plates": [
+    {
+      "id": "annual-plant",
+      "label": {
+        "en": "A yearly plant with two seeds: after twenty years, more than a million.",
+        "es-MX": "Una planta anual con dos semillas: a los veinte años, más de un millón."
+      },
+      "params": {},
+      "file": "plates/annual-plant.svg",
+      "format": "svg"
+    },
+    {
+      "id": "elephants",
+      "label": {
+        "en": "Elephants from one pair after 750 years, if none were destroyed before their time.",
+        "es-MX": "Elefantes de una sola pareja a los 750 años, si ninguno muriera antes de tiempo."
+      },
+      "params": {
+        "kind": "elephant"
+      },
+      "file": "plates/elephants.svg",
+      "format": "svg"
+    },
+    {
+      "id": "ten-years",
+      "label": {
+        "en": "The same plant after ten years: 1,024.",
+        "es-MX": "La misma planta a los diez años: 1,024."
+      },
+      "params": {
+        "plantYears": 10
+      },
+      "file": "plates/ten-years.svg",
+      "format": "svg"
+    },
+    {
+      "id": "people",
+      "label": {
+        "en": "People from one pair, doubling every 25 years for a thousand years.",
+        "es-MX": "Personas de una sola pareja, duplicadas cada 25 años durante mil años."
+      },
+      "params": {
+        "kind": "people"
+      },
+      "file": "plates/people.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A field fills with dots as the years go by; when it is full each dot stands for 1,024 times as many. At the right the same numbers are shown as heights over the years: for most of the time almost nothing is seen, and then the last few steps are as large as all the rest. The plant doubles every year. The elephants are counted pair by pair: a pair is born when its parents are 30, 60 and 90 years old, and each lives a hundred years. The people double every 25 years.",
+      "es-MX": "Un campo se llena de puntos con los años; cuando está lleno, cada punto vale 1,024 veces más. A la derecha los mismos números se ven como alturas a lo largo de los años: durante casi todo el tiempo apenas se ve nada, y los últimos pasos son tan grandes como todos los demás. La planta se duplica cada año. Los elefantes se cuentan pareja por pareja: nace una pareja cuando sus padres tienen 30, 60 y 90 años, y cada uno vive cien. Las personas se duplican cada 25 años."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

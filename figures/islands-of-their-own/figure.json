@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "islands-of-their-own",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/236",
+  "minHeightPx": 395,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "group": {
+      "type": "enum",
+      "values": [
+        "land",
+        "sea",
+        "bermuda"
+      ],
+      "default": "land"
+    }
+  },
+  "plates": [
+    {
+      "id": "galapagos",
+      "label": {
+        "en": "Land birds of the Galápagos: 25 of 26 are found nowhere else.",
+        "es-MX": "Aves terrestres de las Galápagos: 25 de 26 no viven en otro lugar."
+      },
+      "params": {},
+      "file": "plates/galapagos.svg",
+      "format": "svg"
+    },
+    {
+      "id": "sea-birds",
+      "label": {
+        "en": "Sea birds of the Galápagos: 2 of 11.",
+        "es-MX": "Aves marinas de las Galápagos: 2 de 11."
+      },
+      "params": {
+        "group": "sea"
+      },
+      "file": "plates/sea-birds.svg",
+      "format": "svg"
+    },
+    {
+      "id": "bermuda",
+      "label": {
+        "en": "Bermuda: no land bird of its own.",
+        "es-MX": "Bermuda: ningún ave terrestre propia."
+      },
+      "params": {
+        "group": "bermuda"
+      },
+      "file": "plates/bermuda.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A group of islands in the sea, and the coast of the continent. Every bird drawn is a kind. Red ones are found nowhere else; blue ones live on the continent too, and a dotted line joins them to it. In the Galápagos 25 land birds of 26 are red, but only two sea birds of eleven. In Bermuda, about as far from its continent, none is red, for birds are blown there every year. Darwin gives no number for Bermuda; the twelve birds stand for many. The islands are not a map.",
+      "es-MX": "Un grupo de islas en el mar, y la costa del continente. Cada ave dibujada es una especie. Las rojas no viven en ningún otro lugar; las azules viven también en el continente y una línea de puntos las une a él. En las Galápagos son rojas 25 aves terrestres de 26, pero sólo dos aves marinas de once. En Bermuda, casi igual de lejos de su continente, no hay ninguna roja, porque cada año el viento lleva aves hasta allí. Darwin no da un número para Bermuda; las doce aves valen por muchas. Las islas no son un mapa."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}
